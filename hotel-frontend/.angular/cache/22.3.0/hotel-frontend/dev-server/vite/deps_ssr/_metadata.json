@@ -1,0 +1,80 @@
+{
+  "hash": "ed6da633",
+  "configHash": "48588daa",
+  "lockfileHash": "1fefffaa",
+  "browserHash": "e89050b7",
+  "optimized": {
+    "@angular/core": {
+      "src": "../../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "17e43a35",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "83e815d8",
+      "needsInterop": false
+    },
+    "@angular/platform-server/init": {
+      "src": "../../../../../../../node_modules/@angular/platform-server/fesm2022/init.mjs",
+      "file": "@angular_platform-server_init.js",
+      "fileHash": "c0c35bca",
+      "needsInterop": false
+    },
+    "@angular/router": {
+      "src": "../../../../../../../node_modules/@angular/router/fesm2022/router.mjs",
+      "file": "@angular_router.js",
+      "fileHash": "15fbbc5f",
+      "needsInterop": false
+    },
+    "@angular/ssr": {
+      "src": "../../../../../../../node_modules/@angular/ssr/fesm2022/ssr.mjs",
+      "file": "@angular_ssr.js",
+      "fileHash": "9d08a3a4",
+      "needsInterop": false
+    },
+    "@angular/ssr/node": {
+      "src": "../../../../../../../node_modules/@angular/ssr/fesm2022/node.mjs",
+      "file": "@angular_ssr_node.js",
+      "fileHash": "48b76333",
+      "needsInterop": false
+    },
+    "express": {
+      "src": "../../../../../../../node_modules/express/index.js",
+      "file": "express.js",
+      "fileHash": "3e4cf5f3",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "bundled-domino-BXxrkiPC": {
+      "file": "bundled-domino-BXxrkiPC.js",
+      "isDynamicEntry": false
+    },
+    "core-BjtnBgV4": {
+      "file": "core-BjtnBgV4.js",
+      "isDynamicEntry": false
+    },
+    "platform-browser-D_09IRmY": {
+      "file": "platform-browser-D_09IRmY.js",
+      "isDynamicEntry": false
+    },
+    "rolldown-runtime-DYf_mQCB": {
+      "file": "rolldown-runtime-DYf_mQCB.js",
+      "isDynamicEntry": false
+    },
+    "router-D_3-YKh8": {
+      "file": "router-D_3-YKh8.js",
+      "isDynamicEntry": false
+    },
+    "ssr-DK58u5IO": {
+      "file": "ssr-DK58u5IO.js",
+      "isDynamicEntry": false
+    },
+    "xhr2-Z3iAOjXs": {
+      "file": "xhr2-Z3iAOjXs.js",
+      "isDynamicEntry": true
+    }
+  }
+}

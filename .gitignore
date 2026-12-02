@@ -1,0 +1,70 @@
+### SISTEMA OPERATIVO (Windows / macOS) ###
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+### VARIABLES DE ENTORNO Y SECRETOS ###
+.env
+.env.*
+*.local
+application-local.properties
+application-local.yml
+application-dev.properties
+
+### DOCKER / PERSISTENCIA LOCAL ###
+postgres-data/
+pgdata/
+
+### SPRING BOOT / MAVEN / GRADLE ###
+HELP.md
+target/
+build/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### IDEs JAVA (IntelliJ, Eclipse/STS, NetBeans) ###
+.idea/
+*.iws
+*.iml
+*.ipr
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+### ANGULAR (Sin barra inicial para que aplique dentro de hotel-frontend/) ###
+dist/
+tmp/
+out-tsc/
+bazel-out/
+node_modules/
+.angular/cache/
+.sass-cache/
+connect.lock
+coverage/
+__screenshots__/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+libpeerconnection.log
+testem.log
+typings/
+
+### VISUAL STUDIO CODE ###
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/mcp.json
+.history/*
