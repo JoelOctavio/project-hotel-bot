@@ -1,6 +1,8 @@
 services:
   postgres:
-    image: 'postgres:latest'
+    image: 'pgvector/pgvector:pg17'
+    labels:
+     org.springframework.boot.service-connection: 'postgres'
     environment:
       - 'POSTGRES_DB=mydatabase'
       - 'POSTGRES_PASSWORD=secret'
