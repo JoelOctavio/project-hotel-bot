@@ -1,9 +1,11 @@
 package com.example.hotel_backend.reservas.service;
 
-import com.example.hotel_backend.habitacion.HabitacionInfo;
-import com.example.hotel_backend.habitacion.HabitacionService;
-import com.example.hotel_backend.reserva.internal.Reserva;
-import com.example.hotel_backend.reserva.internal.ReservaRepository;
+import com.example.hotel_backend.habitaciones.dto.HabitacionInfo;
+import com.example.hotel_backend.habitaciones.service.HabitacionService;
+import com.example.hotel_backend.reservas.model.Reserva;
+import com.example.hotel_backend.reservas.repository.ReservaRepository;
+import com.example.hotel_backend.reservas.dto.ReservaInfo;
+import com.example.hotel_backend.reservas.dto.PreReservaConfirmadaEvent;
 
 import lombok.RequiredArgsConstructor;
 
@@ -26,7 +28,7 @@ public class ReservaService {
 
     @Transactional
     public ReservaInfo confirmarPreReserva(String huesped, String habitacionId, LocalDate checkin, LocalDate checkout) {
-        HabitacionInfo habitacion = habitacionService.buscarPorId(habitacionId)
+        HabitacionInfo habitacion = habitacionService.obtenerPorId(habitacionId)
                 .orElseThrow(() -> new IllegalArgumentException("La habitación " + habitacionId + " no existe."));
 
         if (!habitacion.disponible()) {
@@ -51,7 +53,7 @@ public class ReservaService {
 
         Reserva guardada = reservaRepository.save(reserva);
 
-        habitacionService.marcarComoOcupada(habitacion.id());
+        habitacionService.marcarOcupada(habitacion.id());
         
         eventPublisher.publishEvent(new PreReservaConfirmadaEvent(
                 guardada.getFolio(),
@@ -82,7 +84,7 @@ public class ReservaService {
                 .map(info -> {
                     BigDecimal total = info.total();
                     if (total == null) {
-                        total = habitacionService.buscarPorId(info.habitacionId())
+                        total = habitacionService.obtenerPorId(info.habitacionId())
                                 .map(h -> h.precioNoche().multiply(BigDecimal.valueOf(info.noches())))
                                 .orElse(BigDecimal.ZERO);
                     }

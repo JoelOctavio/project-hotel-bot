@@ -1,6 +1,6 @@
 package com.example.hotel_backend.servicios.notificaciones;
 
-import com.example.hotel_backend.reserva.PreReservaConfirmadaEvent;
+import com.example.hotel_backend.reservas.dto.PreReservaConfirmadaEvent;
 
 import lombok.extern.slf4j.Slf4j;
 

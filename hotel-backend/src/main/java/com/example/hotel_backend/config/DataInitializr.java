@@ -3,6 +3,7 @@ package com.example.hotel_backend.config;
 import com.example.hotel_backend.habitaciones.dto.HabitacionInfo;
 import com.example.hotel_backend.habitaciones.service.HabitacionService;
 import com.example.hotel_backend.reservas.service.ReservaService;
+import com.example.hotel_backend.reservas.dto.ReservaInfo;
 
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
@@ -23,6 +24,7 @@ import java.util.List;
 public class DataInitializr implements CommandLineRunner{
 
     private final HabitacionService habitacionService;
+    private final ReservaService reservaService;
     private final ObjectMapper objectMapper;
 
     @Override
