@@ -1,0 +1,41 @@
+[
+    {
+        "id": "H01",
+        "tipo": "Estandar",
+        "precioNoche": 1200.00,
+        "disponible": true,
+        "caracteristicas": "Vista a plalla, 1 cama individual, baño basico"
+    },
+
+    {
+        "id": "H02",
+        "tipo": "Principal",
+        "precioNoche": 3000.00,
+        "disponible": true,
+        "caracteristicas": "Vista a plalla y albercas, terraza, 1 cama king, baño con jacuzzi, televicion con servicios de entretenimiento, mini bar, caja fuerte privada, internet de alta velocidad"
+    },
+
+    {
+        "id": "H03",
+        "tipo": "Deluxe",
+        "precioNoche": 2500.00,
+        "disponible": true,
+        "caracteristicas": "Vista a plalla, 1 cama king, baño con jacuzzi, televicion con servicios de entretenimiento, mini bar"
+    },
+
+    {
+        "id": "H04",
+        "tipo": "Estandar",
+        "precioNoche": 1800.00,
+        "disponible": false,
+        "caracteristicas": "Vista a plalla, 2 cama individual, baño basico"
+    },
+
+    {
+        "id": "H05",
+        "tipo": "Suite",
+        "precioNoche": 3500.00,
+        "disponible": true,
+        "caracteristicas": "Vista a plalla, 1 cama king, baño con jacuzzi, televicion con servicios de entretenimiento, mini bar, caja fuerte privada, internet de alta velocidad"
+    }
+]
