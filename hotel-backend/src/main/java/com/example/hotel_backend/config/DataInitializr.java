@@ -4,6 +4,7 @@ import com.example.hotel_backend.habitaciones.dto.HabitacionInfo;
 import com.example.hotel_backend.habitaciones.service.HabitacionService;
 import com.example.hotel_backend.reservas.service.ReservaService;
 import com.example.hotel_backend.reservas.dto.ReservaInfo;
+import com.example.hotel_backend.servicios.conocimientos.service.ConocimientoRagService;
 
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
@@ -25,12 +26,14 @@ public class DataInitializr implements CommandLineRunner{
 
     private final HabitacionService habitacionService;
     private final ReservaService reservaService;
+    private final ConocimientoRagService conocimientoRagService;
     private final ObjectMapper objectMapper;
 
     @Override
     public void run(String... args) throws Exception {
         cargarHabitacionesIniciales();
         cargarReservasIniciales();
+        conocimientoRagService.inicializarBaseConocimiento();
     }
 
     private void cargarHabitacionesIniciales() throws Exception{
