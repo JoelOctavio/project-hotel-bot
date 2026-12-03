@@ -1,6 +1,6 @@
 package com.example.hotel_backend.reservas.dto;
 
-import java.matt.BigDecimal;
+import java.math.BigDecimal;
 import java.time.LocalDate;
 
 public record PreReservaConfirmadaEvent(
