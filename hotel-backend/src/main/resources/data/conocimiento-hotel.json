@@ -1,0 +1,82 @@
+[
+  {
+    "categoria": "Horarios",
+    "pregunta": "¿Cuál es el horario de check-in y check-out en Hotel Cielo?",
+    "respuesta": "El check-in oficial es a partir de las 15:00 horas y el check-out es hasta las 12:00 horas (mediodía). Sujeto a disponibilidad, ofrecemos early check-in o late check-out sin costo adicional para huéspedes de la Suite."
+  },
+  {
+    "categoria": "Gastronomía",
+    "pregunta": "¿El desayuno está incluido en la tarifa de la habitación?",
+    "respuesta": "Sí, todas nuestras tarifas incluyen desayuno buffet gourmet en el Restaurante Mirador de 7:00 a 11:00 horas, con opciones continentales, platillos regionales y menú saludable."
+  },
+  {
+    "categoria": "Conectividad",
+    "pregunta": "¿El hotel cuenta con conexión Wi-Fi gratuita?",
+    "respuesta": "Sí, ofrecemos Wi-Fi de alta velocidad por fibra óptica sin costo en todas las habitaciones, terrazas, alberca y áreas comunes."
+  },
+  {
+    "categoria": "Estacionamiento",
+    "pregunta": "¿Tienen estacionamiento o servicio de valet parking?",
+    "respuesta": "Contamos con estacionamiento privado techado con vigilancia las 24 horas y servicio de valet parking cortesía del hotel para todos nuestros huéspedes."
+  },
+  {
+    "categoria": "Políticas",
+    "pregunta": "¿Hotel Cielo acepta mascotas (pet-friendly)?",
+    "respuesta": "Aceptamos mascotas pequeñas de hasta 10 kg únicamente en habitaciones Estándar de planta baja con vista al jardín, con un cargo adicional de limpieza de $450 MXN por estancia. Se requiere notificación previa."
+  },
+  {
+    "categoria": "Políticas",
+    "pregunta": "¿Cuál es la política de cancelación y modificación de reservas?",
+    "respuesta": "Las cancelaciones o cambios de fecha realizados con al menos 48 horas de anticipación al check-in no tienen penalización. Cancelaciones con menos de 48 horas generan un cargo equivalente a la primera noche."
+  },
+  {
+    "categoria": "Amenidades",
+    "pregunta": "¿Qué horario tienen la alberca y el spa?",
+    "respuesta": "La alberca climatizada panorámica abre todos los días de 8:00 a 22:00 horas. Nuestro Spa Cielo ofrece masajes relajantes y tratamientos faciales de 10:00 a 20:00 horas con previa reservación."
+  },
+  {
+    "categoria": "Transporte",
+    "pregunta": "¿Ofrecen traslado desde y hacia el aeropuerto?",
+    "respuesta": "Sí, disponemos de transporte privado ejecutivo desde y hacia el aeropuerto por $600 MXN por trayecto (hasta 4 pasajeros). Debe solicitarse al menos 24 horas antes de su llegada."
+  },
+  {
+    "categoria": "Servicios",
+    "pregunta": "¿Cuentan con servicio a la habitación (room service)?",
+    "respuesta": "Sí, el servicio a la habitación está disponible las 24 horas con menú completo de restaurante hasta las 23:00 horas y carta nocturna ligera durante la madrugada."
+  },
+  {
+    "categoria": "Pagos",
+    "pregunta": "¿Qué métodos de pago aceptan para confirmar una reserva?",
+    "respuesta": "Aceptamos tarjetas de crédito y débito Visa, Mastercard y American Express, transferencias bancarias SPEI y pago en efectivo a la llegada. La pre-reserva en línea no requiere cargo inmediato."
+  },
+  {
+    "categoria": "Habitaciones",
+    "pregunta": "¿Se pueden solicitar camas extra o cunas en las habitaciones?",
+    "respuesta": "Las cunas para bebés menores de 2 años son gratuitas bajo petición. Se puede añadir una cama extra plegable en habitaciones Deluxe o Suite por $500 MXN por noche."
+  },
+  {
+    "categoria": "Políticas",
+    "pregunta": "¿Los niños pagan tarifa adicional?",
+    "respuesta": "Hasta 2 niños menores de 12 años se hospedan gratis compartiendo habitación con sus padres en las camas existentes (aplica en Estándar con 2 camas matrimoniales y Suite)."
+  },
+  {
+    "categoria": "Políticas",
+    "pregunta": "¿Está permitido fumar dentro del hotel?",
+    "respuesta": "Hotel Cielo es un espacio 100% libre de humo en habitaciones y áreas cerradas. Únicamente se permite fumar en la terraza privada de la Suite y en el área designada del jardín exterior."
+  },
+  {
+    "categoria": "Ubicación",
+    "pregunta": "¿Qué tan cerca está el hotel de la playa y el centro?",
+    "respuesta": "Hotel Cielo está ubicado frente al malecón, a 2 minutos caminando del acceso directo a la playa y a 10 minutos en automóvil del centro histórico y zona gastronómica."
+  },
+  {
+    "categoria": "Eventos",
+    "pregunta": "¿Cuentan con salones para reuniones ejecutivas o eventos privados?",
+    "respuesta": "Disponemos de la Sala Horizonte con capacidad para 30 personas, equipada con pantalla 4K, sistema de videoconferencia y servicio de coffee break bajo cotización."
+  },
+  {
+    "categoria": "Atención",
+    "pregunta": "¿Cuál es el horario de recepción y concierge?",
+    "respuesta": "Nuestra recepción y servicio de concierge operan las 24 horas del día, los 365 días del año, para asistirle con tours, reservaciones en restaurantes y requerimientos especiales."
+  }
+]
