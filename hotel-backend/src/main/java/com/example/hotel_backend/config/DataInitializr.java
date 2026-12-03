@@ -2,6 +2,7 @@ package com.example.hotel_backend.config;
 
 import com.example.hotel_backend.habitaciones.dto.HabitacionInfo;
 import com.example.hotel_backend.habitaciones.service.HabitacionService;
+import com.example.hotel_backend.reservas.service.ReservaService;
 
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
@@ -27,6 +28,7 @@ public class DataInitializr implements CommandLineRunner{
     @Override
     public void run(String... args) throws Exception {
         cargarHabitacionesIniciales();
+        cargarReservasIniciales();
     }
 
     private void cargarHabitacionesIniciales() throws Exception{
@@ -36,6 +38,17 @@ public class DataInitializr implements CommandLineRunner{
                 List<HabitacionInfo> habitaciones = objectMapper.readValue(input, new TypeReference<>() {});
                 habitacionService.guardarLoteInicial(habitaciones);
                 log.info("Se cargaron {} habitaciones iniciales de data/habitaciones.json a Postgres", habitaciones.size());
+            }
+        }
+    }
+
+    private void cargarReservasIniciales() throws Exception {
+        if (reservaService.contarReservas() == 0) {
+            ClassPathResource resource = new ClassPathResource("data/reservas.json");
+            try (InputStream is = resource.getInputStream()) {
+                List<ReservaInfo> reservas = objectMapper.readValue(is, new TypeReference<>() {});
+                reservaService.guardarLoteInicial(reservas);
+                log.info("Se cargaron {} reservas iniciales desde data/reservas.json a PostgreSQL.", reservas.size());
             }
         }
     }
