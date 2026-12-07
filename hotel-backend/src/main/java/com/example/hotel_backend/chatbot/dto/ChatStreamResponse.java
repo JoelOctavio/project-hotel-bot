@@ -1,4 +1,4 @@
-package com.example.hotel_backend.config;
+package com.example.hotel_backend.chatbot.dto;
 
 import com.example.hotel_backend.reservas.dto.ReservaInfo;
 
