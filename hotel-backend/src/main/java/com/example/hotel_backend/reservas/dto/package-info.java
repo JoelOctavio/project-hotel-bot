@@ -1,0 +1,2 @@
+@org.springframework.modulith.NamedInterface("api")
+package com.example.hotel_backend.reservas.dto;
